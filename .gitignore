@@ -1,1 +1,18 @@
+# Google API credentials — service account, OAuth client, cached token.
+# Blanket rule on purpose: this project reads credentials from JSON files,
+# so excluding the whole extension is safer than listing filenames.
 *.json
+
+# Virtual environment — rebuild from requirements.txt instead
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local config
+.env
+
+# macOS
+.DS_Store
